@@ -11,7 +11,7 @@ I'm looking for **summer internships and spring weeks in finance and fintech**.
 **[Investment Research Terminal](https://github.com/serian-del/investment-research-terminal)**
 A personal research tool for my own portfolio: imports broker statements, measures returns against the market in pounds, values companies, scores ideas and sizes positions from risk limits. It never trades. Over 600 automated tests and a full audit of its financial calculations.
 
-**[ClubPulse](https://github.com/serian-del/clubpulse)** · [clubpulse.golf](https://www.clubpulse.golf)
+**[ClubPulse](https://github.com/serian-del/clubpulse-case-study)** (case study, code private) · [clubpulse.golf](https://www.clubpulse.golf)
 A startup I founded: a 24-hour chat concierge for golf club websites that answers visitors' questions and captures leads. Includes the pricing model, the cost of running it per message, and the spending caps that protect it.
 
 **[Website for the Yme Foundation](https://github.com/serian-del/yme-website)** · [yme.no](https://www.yme.no)
