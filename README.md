@@ -18,7 +18,7 @@ A startup I founded: a 24-hour chat concierge for golf club websites that answer
 A volunteer website for a Norwegian humanitarian foundation working in Somalia, with a donation page, built so their own team can keep it up to date.
 
 **[Ascend](https://github.com/serian-del/ascend-dashboard)** · [live demo](https://serian-del.github.io/ascend-dashboard/)
-A marathon training dashboard that plays like a game: runs, gym sessions, sleep and study earn XP and levels, while it tracks training load, daily readiness and a race-time prediction. The public demo runs on made-up data.
+A personal dashboard that turns self-improvement into a game. Running, gym, recovery, habits and learning feed one system of XP, levels, quests and badges, alongside nutrition tracking, daily readiness and Strava and Notion sync. The public demo runs on made-up data.
 
 ### Get in touch
 
