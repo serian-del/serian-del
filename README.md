@@ -2,7 +2,7 @@
 
 I'm a second-year Economics and Finance student at the University of Reading. I'm not a computer science student, but I like building real things: a tool I use for my own investing, a startup, and a website for a charity.
 
-I build with Claude as my coding partner. I decide what gets built, how it works, how it's priced and how it's kept safe, and Claude writes most of the code. What I bring is the product thinking, the finance and the judgement about what can go wrong.
+I design the tools, choose the financial methods, set the pricing and safety limits, and test the results against real figures, using AI (Claude) to write most of the code. What I bring is the product thinking, the finance and the judgement about what can go wrong.
 
 I'm looking for **summer internships and spring weeks in finance and fintech**.
 
